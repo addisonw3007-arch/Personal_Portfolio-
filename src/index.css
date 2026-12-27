@@ -937,3 +937,27 @@ footer p {
 .resume-page { background:#f2e9df; }
 .project-art-ring { border-color:#30231e; }
 ::selection { background:#b89c86; color:#241d19; }
+
+
+/* Final consistent neutral palette for project cards and contact block. */
+.project-grid .project-card.lime { background-color: #d8c5b3; }
+.project-grid .project-card.lavender { background-color: #ccb7a3; }
+.project-grid .project-card.cream { background-color: #efe4d8; }
+.project-grid .project-card.blue { background-color: #c2a48e; }
+.project-grid .project-card .project-art {
+  background: rgba(255, 255, 255, .14);
+  border-color: rgba(36, 29, 25, .38);
+}
+.project-grid .project-card .project-art-ring {
+  border-color: rgba(36, 29, 25, .82);
+  box-shadow: 40px 28px 0 rgba(247, 242, 233, .36);
+}
+.project-grid .project-card .project-tags span,
+.project-grid .project-card .project-title a {
+  border-color: rgba(36, 29, 25, .4);
+}
+.connect-section { background-color: #e2d3c5; }
+.connect-section .social-list,
+.connect-section .social-list a {
+  border-color: rgba(36, 29, 25, .42);
+}
